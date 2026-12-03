@@ -1,7 +1,7 @@
 ---
 title: "Biaya Dak Rumah Per Meter: Panduan Lengkap dan Estimasi Akurat 2026"
 date: "2026-11-02"
-lastmod: "2026-11-03"
+lastmod: "2026-12-03"
 categories: "[blog]"
 focus_keyphrase: "biaya dak rumah per meter"
 meta_title: "Biaya Dak Rumah Per Meter: Panduan Lengkap dan Estimasi Akurat 2026 - BetonCorPlus"
@@ -16,7 +16,7 @@ draft: false
 
 ![Biaya Dak Rumah Per Meter: Panduan Lengkap dan Estimasi Akurat 2026](/images/artikel/biaya-dak-rumah-per-meter.jpg)
 
-Artikel ini akan memandu Anda menavigasi kompleksitas biaya dak rumah per meter. Kami akan mengulas faktor-faktor penentu harga, memberikan estimasi material, membahas biaya tenaga kerja, dan menjelaskan keuntungan menggunakan jasa profesional seperti BetonCorPlus. Dengan informasi yang lengkap ini, Anda dapat merencanakan anggaran pengecoran dak rumah Anda dengan lebih akurat.
+Artikel ini akan memandu Anda menavigasi kompleksitas biaya dak rumah per meter. Kami akan mengulas faktor-faktor penentu harga, memberikan estimasi material, membahas biaya tenaga kerja, dan menjelaskan keuntungan menggunakan jasa profesional seperti BetonCorPlus. Dengan informasi yang lengkap ini, Anda dapat merencanakan anggaran pengecoran dak rumah Anda dengan lebih akurat, dan juga mempelajari [cara membuat dak rumah](/categories/blog/cara-membuat-dak-rumah/) untuk pemahaman yang lebih mendalam.
 
 ## Faktor-Faktor Penentu Biaya Pengecoran Dak Rumah
 

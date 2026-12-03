@@ -1,6 +1,7 @@
 ---
 title: "Chord Rumah ke Rumah Hindia: Panduan Pemilihan dan Pengecoran Beton Readymix untuk Renovasi Struktur Lama"
 date: "2026-12-02"
+lastmod: "2026-12-03"
 categories: "[blog]"
 focus_keyphrase: "chord rumah ke rumah hindia"
 meta_title: "Chord Rumah ke Rumah Hindia: Panduan Pemilihan dan Pengecoran Beton Readymix untuk Renovasi Struktur Lama - BetonCorPlus"
@@ -22,7 +23,7 @@ Chord rumah Hindia, atau rumah panggung tradisional Betawi, seringkali dibangun 
 
 Dalam proses renovasi, Anda perlu mempertimbangkan beberapa faktor penting dalam memilih beton readymix. Pertama, **mutu beton** yang sesuai dengan kebutuhan struktural. Untuk perkuatan fondasi dan kolom, mutu K-225 hingga K-300 umumnya sudah memadai. Namun, jika terdapat beban dinamis yang signifikan atau persyaratan khusus, mutu yang lebih tinggi seperti K-350 atau bahkan K-400 mungkin diperlukan.  Kedua, **kemudahan pengerjaan**. Beton readymix yang mudah dipompa dan diratakan akan menghemat waktu dan biaya tenaga kerja. Ketiga, **daya tahan** terhadap kondisi lingkungan.  Di wilayah Jabodetabek, beton readymix yang memiliki ketahanan terhadap kelembaban dan serangan sulfat sangat direkomendasikan.
 
-Sebagai contoh, jika Anda ingin memperkuat fondasi chord rumah Hindia dengan menambahkan *footing* beton, Anda perlu menghitung volume beton yang dibutuhkan. Misalkan *footing* memiliki dimensi 1 meter x 1 meter x 0,3 meter. Volume beton yang dibutuhkan adalah 1 m x 1 m x 0,3 m = 0,3 m³. Jika Anda membutuhkan 5 *footing*, total volume beton yang diperlukan adalah 1,5 m³.  Kami sarankan untuk memesan sedikit lebih banyak (sekitar 5-10%) untuk mengantisipasi kehilangan material selama proses pengecoran.
+Sebagai contoh, jika Anda ingin memperkuat fondasi chord rumah Hindia dengan menambahkan *footing* beton, Anda perlu menghitung volume beton yang dibutuhkan. [Pelajari lebih lanjut tentang chord rumah bujang](/categories/blog/chord-rumah-bujang/) untuk memahami praktik umum dalam pembangunan rumah mandiri di Jabodetabek. Misalkan *footing* memiliki dimensi 1 meter x 1 meter x 0,3 meter. Volume beton yang dibutuhkan adalah 1 m x 1 m x 0,3 m = 0,3 m³. Jika Anda membutuhkan 5 *footing*, total volume beton yang diperlukan adalah 1,5 m³.  Kami sarankan untuk memesan sedikit lebih banyak (sekitar 5-10%) untuk mengantisipasi kehilangan material selama proses pengecoran.
 
 ## Memilih Mutu Beton Readymix yang Tepat untuk Chord Rumah Hindia
 

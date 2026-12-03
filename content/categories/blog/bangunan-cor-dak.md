@@ -1,7 +1,7 @@
 ---
 title: "Bangunan Cor Dak: Panduan Lengkap Material, Pelaksanaan, dan Estimasi Biaya 2026"
 date: "2026-10-25"
-lastmod: "2026-10-25"
+lastmod: "2026-12-03"
 categories: "[blog]"
 focus_keyphrase: "bangunan cor dak"
 meta_title: "Bangunan Cor Dak: Panduan Lengkap Material, Pelaksanaan, dan Estimasi Biaya 2026 - BetonCorPlus"
@@ -37,7 +37,7 @@ Proses pengecoran dak beton memerlukan serangkaian tahapan yang dilaksanakan sec
 3.  **Pengecoran Beton:** Tuangkan beton readymix secara merata ke dalam bekisting. Manfaatkan vibrator beton untuk memadatkan campuran dan menghilangkan potensi rongga udara.
 4.  **Perawatan Beton:** Lakukan perawatan beton secara intensif selama minimal 7 hari setelah proses pengecoran. Basahi permukaan beton secara berkala untuk mencegah keretakan akibat penguapan air yang terlalu cepat.
 
-Perawatan beton adalah tahapan yang tidak boleh diabaikan.  Beton membutuhkan kelembaban yang memadai selama proses hidrasi. Kurangnya kelembaban dapat menyebabkan retak dan mengurangi kekuatan struktural beton.
+Perawatan beton adalah tahapan yang tidak boleh diabaikan, dan untuk memastikan kualitas cor halaman rumah Anda, pelajari [panduan lengkap pengecoran halaman rumah](/categories/blog/cara-membuat-cor-halaman-rumah/).  Beton membutuhkan kelembaban yang memadai selama proses hidrasi. Kurangnya kelembaban dapat menyebabkan retak dan mengurangi kekuatan struktural beton.
 
 ## Estimasi Biaya dan Pemilihan Penyedia Beton Readymix
 

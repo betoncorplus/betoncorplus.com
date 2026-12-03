@@ -1,6 +1,7 @@
 ---
 title: "Cor Lantai 2 Retak? Penyebab, Pencegahan, dan Solusi Terbaik"
 date: "2026-10-13"
+lastmod: "2026-12-03"
 categories: "[blog]"
 focus_keyphrase: "cor lantai 2 retak"
 meta_title: "Cor Lantai 2 Retak? Penyebab, Pencegahan, dan Solusi Terbaik - BetonCorPlus"
@@ -44,7 +45,7 @@ Selain memilih mutu beton yang tepat, proses pengecoran yang benar juga sangat p
 
 ### Solusi Perbaikan Cor Lantai 2 yang Retak
 
-Jika cor lantai 2 Anda sudah terlanjur retak, jangan panik. Ada beberapa solusi perbaikan yang dapat dilakukan, tergantung pada jenis dan tingkat keparahan retakan. Untuk retakan rambut (lebar kurang dari 1 mm), Anda dapat menggunakan metode pelapisan dengan material waterproofing atau resin epoxy. Metode ini bertujuan untuk menutup retakan dan mencegah air masuk ke dalam struktur beton.
+Jika cor lantai 2 Anda sudah terlanjur retak, jangan panik. Ada beberapa solusi perbaikan yang dapat dilakukan, tergantung pada jenis dan tingkat keparahan retakan. Untuk retakan rambut (lebar kurang dari 1 mm), Anda dapat menggunakan metode pelapisan dengan material waterproofing atau resin epoxy, dan untuk panduan lebih detail mengenai [cara mengatasi retak pada cor beton](/categories/blog/cara-mengatasi-retak-pada-cor-beton/) bisa Anda pelajari di artikel kami. Metode ini bertujuan untuk menutup retakan dan mencegah air masuk ke dalam struktur beton.
 
 Untuk retakan yang lebih lebar (melebihi 1 mm), diperlukan perbaikan yang lebih komprehensif. Salah satu solusinya adalah dengan melakukan injeksi resin epoxy ke dalam retakan. Resin epoxy akan mengisi seluruh rongga retakan dan mengikat kembali bagian-bagian beton yang terpisah. Metode ini efektif untuk mengembalikan kekuatan struktural lantai 2.
 
