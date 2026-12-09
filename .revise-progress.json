@@ -396,7 +396,20 @@
     "/categories/pagar/daftar-harga-pagar-beton-precast-cibubur-jakarta/",
     "/categories/pagar/daftar-harga-pagar-beton-precast-ciganjur-jakarta/",
     "/categories/pagar/daftar-harga-pagar-beton-precast-cilangkap-jakarta/",
-    "/categories/pagar/daftar-harga-pagar-beton-precast-cileungsi-bogor/"
+    "/categories/pagar/daftar-harga-pagar-beton-precast-cileungsi-bogor/",
+    "/categories/pagar/daftar-harga-pagar-beton-precast-babakan-madang-bogor/",
+    "/categories/pagar/daftar-harga-pagar-beton-precast-bali-mester-jakarta/",
+    "/categories/pagar/daftar-harga-pagar-beton-precast-cilandak-jakarta/",
+    "/categories/pagar/daftar-harga-pagar-beton-precast-cimpaeun-depok/",
+    "/categories/pagar/daftar-harga-pagar-beton-precast-duren-sawit-jakarta/",
+    "/categories/pagar/daftar-harga-pagar-beton-precast-duri-kepa-jakarta/",
+    "/categories/pagar/daftar-harga-pagar-beton-precast-galur-jakarta/",
+    "/categories/pagar/daftar-harga-pagar-beton-precast-gekbrong-kabupaten-cianjur/",
+    "/categories/pagar/daftar-harga-pagar-beton-precast-gunung-putri-bogor/",
+    "/categories/pagar/daftar-harga-pagar-beton-precast-jasinga-bogor/",
+    "/categories/pagar/daftar-harga-pagar-beton-precast-jatinegara-kaum-jakarta/",
+    "/categories/pagar/daftar-harga-pagar-beton-precast-jayakerta-karawang/",
+    "/categories/pagar/daftar-harga-pagar-beton-precast-jelambar-jakarta/"
   ],
   "failed": {
     "/categories/jalan/jual-cor-beton-readymix-untuk-jalan-di-babakan-asem-tangerang/": 2,
@@ -774,9 +787,13 @@
     "/categories/pompa/tempat-sewa-concrete-pump-untuk-cor-di-mekar-kondang-tangerang/": 1,
     "/categories/pagar/daftar-harga-pagar-beton-precast-babakan-madang-bogor/": 1,
     "/categories/pagar/daftar-harga-pagar-beton-precast-bali-mester-jakarta/": 1,
-    "/categories/pagar/daftar-harga-pagar-beton-precast-bojongpicung-kabupaten-cianjur/": 1,
-    "/categories/pagar/daftar-harga-pagar-beton-precast-cibinong-kabupaten-cianjur/": 1,
-    "/categories/pagar/daftar-harga-pagar-beton-precast-cilaku-kabupaten-cianjur/": 1,
-    "/categories/pagar/daftar-harga-pagar-beton-precast-cilandak-jakarta/": 1
+    "/categories/pagar/daftar-harga-pagar-beton-precast-bojongpicung-kabupaten-cianjur/": 2,
+    "/categories/pagar/daftar-harga-pagar-beton-precast-cibinong-kabupaten-cianjur/": 2,
+    "/categories/pagar/daftar-harga-pagar-beton-precast-cilaku-kabupaten-cianjur/": 2,
+    "/categories/pagar/daftar-harga-pagar-beton-precast-cilandak-jakarta/": 1,
+    "/categories/pagar/daftar-harga-pagar-beton-precast-cipayung-depok/": 1,
+    "/categories/pagar/daftar-harga-pagar-beton-precast-duri-kosambi-jakarta/": 1,
+    "/categories/pagar/daftar-harga-pagar-beton-precast-gandul-depok/": 1,
+    "/categories/pagar/daftar-harga-pagar-beton-precast-gelora-jakarta/": 1
   }
 }
