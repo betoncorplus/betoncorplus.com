@@ -1,6 +1,7 @@
 ---
 title: "Update Harga Uditch beton di Caringin Bogor"
 date: "2025-10-05"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Caringin Bogor - Penawaran harga Uditch beton dan faktor-faktor yang memengaruhinya dibahas dalam artikel ini, serta cara mendapatkannya..."

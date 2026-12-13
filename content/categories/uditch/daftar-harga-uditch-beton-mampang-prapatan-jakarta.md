@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Uditch beton di Mampang Prapatan Jakarta"
 date: "2025-01-10"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Mampang Prapatan Jakarta - Artikel ini membahas tentang harga Uditch beton, faktor-faktor yang memengaruhinya, dan bagaimana Anda bisa memperoleh penawaran..."

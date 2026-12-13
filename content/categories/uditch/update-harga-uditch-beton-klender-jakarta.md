@@ -1,6 +1,7 @@
 ---
 title: "Update Harga Uditch beton di Klender Jakarta"
 date: "2024-10-03"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Klender Jakarta - Penawaran harga Uditch beton dan faktor-faktor yang memengaruhinya dibahas dalam artikel ini, serta cara mendapatkannya..."

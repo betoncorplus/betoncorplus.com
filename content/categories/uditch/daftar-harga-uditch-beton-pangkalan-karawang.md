@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Uditch beton di Pangkalan Karawang"
 date: "2024-01-29"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Pangkalan Karawang - Artikel ini membahas mengenai harga Uditch beton, faktor-faktor yang memengaruhinya, dan bagaimana Anda bisa mendapatkan penawaran..."

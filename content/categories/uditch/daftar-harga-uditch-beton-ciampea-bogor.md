@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Uditch beton di Ciampea Bogor"
 date: "2024-08-31"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Ciampea Bogor - Artikel ini membahas tentang harga Uditch beton, faktor-faktor yang memengaruhinya, dan bagaimana Anda bisa mendapatkan penawaran..."

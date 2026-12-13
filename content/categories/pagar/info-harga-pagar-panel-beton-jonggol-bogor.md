@@ -1,6 +1,7 @@
 ---
 title: "Info Harga Pagar Panel Beton di Jonggol Bogor"
 date: "2025-09-07"
+lastmod: "2026-12-13"
 categories: ["pagar"]
 type: "product"
 description: "artikel ini akan membahas mengenai Pagar Panel Beton, faktor-faktor yang mempengaruhinya, serta cara Anda untuk memperoleh..."

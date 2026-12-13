@@ -1,6 +1,7 @@
 ---
 title: "Update Harga Pagar Panel Beton di Rengasdengklok Karawang"
 date: "2025-09-04"
+lastmod: "2026-12-13"
 categories: ["pagar"]
 type: "product"
 description: "Pagar Panel Beton di Rengasdengklok Karawang, artikel ini membahas tentang Pagar Panel Beton, faktor-faktor yang mempengaruhi harganya, dan bagaimana Anda bisa mendapatkan..."

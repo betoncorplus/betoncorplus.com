@@ -1,6 +1,7 @@
 ---
 title: "Update Harga Uditch beton di Sukajaya Bogor"
 date: "2024-08-29"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Sukajaya Bogor - Artikel ini membahas mengenai harga Uditch beton, faktor-faktor yang memengaruhinya, dan bagaimana Anda bisa mendapatkan penawaran..."

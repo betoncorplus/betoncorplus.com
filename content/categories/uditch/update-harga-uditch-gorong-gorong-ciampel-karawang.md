@@ -1,6 +1,7 @@
 ---
 title: "Update Harga Uditch Gorong-gorong di Ciampel Karawang"
 date: "2024-11-25"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch Gorong-gorong di Ciampel Karawang - Penawaran harga Uditch Gorong-gorong dan faktor-faktor yang memengaruhinya dibahas dalam artikel ini, serta cara mendapatkannya..."

@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Pagar Panel Beton di Pasir Putih Depok"
 date: "2025-08-13"
+lastmod: "2026-12-13"
 categories: ["pagar"]
 type: "product"
 description: "Pagar Panel Beton di Pasir Putih Depok, artikel ini membahas tentang Pagar Panel Beton, faktor-faktor yang mempengaruhi harganya, dan bagaimana Anda bisa mendapatkan..."

@@ -1,6 +1,7 @@
 ---
 title: "Update Harga Pagar Panel Beton di Karang Anyar Jakarta"
 date: "2024-08-05"
+lastmod: "2026-12-13"
 categories: ["pagar"]
 type: "product"
 description: "artikel ini akan membahas mengenai Pagar Panel Beton, faktor-faktor yang mempengaruhinya, serta cara Anda untuk mendapatkan..."

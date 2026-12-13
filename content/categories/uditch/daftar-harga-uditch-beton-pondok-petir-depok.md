@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Uditch beton di Pondok Petir Depok"
 date: "2025-03-28"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Pondok Petir Depok - Artikel ini membahas tentang harga Uditch beton, faktor-faktor yang memengaruhinya, dan bagaimana Anda bisa memperoleh penawaran..."

@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Pagar Panel Beton di Karet Kuningan Jakarta"
 date: "2025-03-18"
+lastmod: "2026-12-13"
 categories: ["pagar"]
 type: "product"
 description: "artikel ini akan membahas mengenai Pagar Panel Beton, faktor-faktor yang mempengaruhinya, serta cara Anda untuk memperoleh..."

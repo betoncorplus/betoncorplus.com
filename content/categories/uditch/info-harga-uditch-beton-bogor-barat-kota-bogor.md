@@ -1,6 +1,7 @@
 ---
 title: "Info Harga Uditch beton di Bogor Barat Kota Bogor"
 date: "2025-09-23"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Bogor Barat Kota Bogor - Penawaran harga Uditch beton dan faktor-faktor yang memengaruhinya dibahas dalam artikel ini, serta cara mendapatkannya..."

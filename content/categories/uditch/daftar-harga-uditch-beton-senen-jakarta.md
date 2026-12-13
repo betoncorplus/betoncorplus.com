@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Uditch beton di Senen Jakarta"
 date: "2024-05-14"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Senen Jakarta - Artikel ini membahas tentang harga Uditch beton, faktor-faktor yang memengaruhinya, dan bagaimana Anda bisa mendapatkan penawaran..."

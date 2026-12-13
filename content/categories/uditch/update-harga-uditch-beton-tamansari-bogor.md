@@ -1,6 +1,7 @@
 ---
 title: "Update Harga Uditch beton di Tamansari Bogor"
 date: "2025-05-31"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Tamansari Bogor - Penawaran harga Uditch beton dan faktor-faktor yang memengaruhinya dibahas dalam artikel ini, serta cara mendapatkannya..."

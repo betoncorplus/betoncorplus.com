@@ -1,6 +1,7 @@
 ---
 title: "Info Harga Pagar Panel Beton di Cengkareng Jakarta"
 date: "2025-08-28"
+lastmod: "2026-12-13"
 categories: ["pagar"]
 type: "product"
 description: "Pagar Panel Beton di Cengkareng Jakarta, artikel ini membahas tentang Pagar Panel Beton, faktor-faktor yang mempengaruhi harganya, dan bagaimana Anda bisa mendapatkan..."

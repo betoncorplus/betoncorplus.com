@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Uditch beton di Citeureup Bogor"
 date: "2025-10-19"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Citeureup Bogor - Penawaran harga Uditch beton dan faktor-faktor yang memengaruhinya dibahas dalam artikel ini, serta cara mendapatkannya..."

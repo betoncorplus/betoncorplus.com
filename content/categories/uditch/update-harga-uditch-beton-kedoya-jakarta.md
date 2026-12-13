@@ -1,6 +1,7 @@
 ---
 title: "Update Harga Uditch beton di Kedoya Jakarta"
 date: "2025-08-08"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Kedoya Jakarta - Penawaran harga Uditch beton dan faktor-faktor yang memengaruhinya dibahas dalam artikel ini, serta cara mendapatkannya..."

@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Pagar Panel Beton di Tirtajaya Depok"
 date: "2025-11-10"
+lastmod: "2026-12-13"
 categories: ["pagar"]
 type: "product"
 description: "Pagar Panel Beton di Tirtajaya Depok, artikel ini membahas tentang Pagar Panel Beton, faktor-faktor yang mempengaruhi harganya, dan bagaimana Anda bisa mendapatkan..."

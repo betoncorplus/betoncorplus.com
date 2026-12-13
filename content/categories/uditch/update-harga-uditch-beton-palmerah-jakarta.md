@@ -1,6 +1,7 @@
 ---
 title: "Update Harga Uditch beton di Palmerah Jakarta"
 date: "2025-04-21"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Palmerah Jakarta - Artikel ini membahas mengenai harga Uditch beton, faktor-faktor yang memengaruhinya, dan bagaimana Anda bisa memperoleh penawaran..."

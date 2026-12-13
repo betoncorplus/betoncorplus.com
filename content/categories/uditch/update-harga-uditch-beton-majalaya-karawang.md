@@ -1,6 +1,7 @@
 ---
 title: "Update Harga Uditch beton di Majalaya Karawang"
 date: "2025-05-28"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Majalaya Karawang - Artikel ini membahas mengenai harga Uditch beton, faktor-faktor yang memengaruhinya, dan bagaimana Anda bisa memperoleh penawaran..."

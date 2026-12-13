@@ -1,6 +1,7 @@
 ---
 title: "Update Harga Uditch beton di Cibungbulang Bogor"
 date: "2024-03-23"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Cibungbulang Bogor - Penawaran harga Uditch beton dan faktor-faktor yang memengaruhinya dibahas dalam artikel ini, serta cara mendapatkannya..."

@@ -1,6 +1,7 @@
 ---
 title: "Update Harga Uditch beton di Kota Bambu Jakarta"
 date: "2025-04-04"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Kota Bambu Jakarta - Artikel ini membahas tentang harga Uditch beton, faktor-faktor yang memengaruhinya, dan bagaimana Anda bisa memperoleh penawaran..."

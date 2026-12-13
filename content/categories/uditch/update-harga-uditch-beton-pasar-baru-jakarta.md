@@ -1,6 +1,7 @@
 ---
 title: "Update Harga Uditch beton di Pasar Baru Jakarta"
 date: "2024-08-31"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Pasar Baru Jakarta - Artikel ini membahas mengenai harga Uditch beton, faktor-faktor yang memengaruhinya, dan bagaimana Anda bisa memperoleh penawaran..."

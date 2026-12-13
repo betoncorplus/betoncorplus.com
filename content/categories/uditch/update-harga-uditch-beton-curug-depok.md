@@ -1,6 +1,7 @@
 ---
 title: "Update Harga Uditch beton di Curug Depok"
 date: "2025-09-15"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Curug Depok - Penawaran harga Uditch beton dan faktor-faktor yang memengaruhinya dibahas dalam artikel ini, serta cara mendapatkannya..."

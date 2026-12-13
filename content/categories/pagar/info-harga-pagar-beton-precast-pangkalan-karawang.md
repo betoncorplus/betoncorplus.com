@@ -1,6 +1,7 @@
 ---
 title: "Info Harga Pagar Beton Precast di Pangkalan Karawang"
 date: "2024-01-26"
+lastmod: "2026-12-13"
 categories: ["pagar"]
 type: "product"
 description: "artikel ini akan membahas mengenai Pagar Beton Precast, faktor-faktor yang mempengaruhinya, serta cara Anda untuk memperoleh..."

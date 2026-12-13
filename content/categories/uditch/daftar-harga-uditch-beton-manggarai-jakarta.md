@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Uditch beton di Manggarai Jakarta"
 date: "2025-06-09"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Manggarai Jakarta - Artikel ini membahas mengenai harga Uditch beton, faktor-faktor yang memengaruhinya, dan bagaimana Anda bisa memperoleh penawaran..."

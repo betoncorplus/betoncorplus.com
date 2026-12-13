@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Uditch beton di Baktijaya Depok"
 date: "2025-05-14"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Baktijaya Depok - Penawaran harga Uditch beton dan faktor-faktor yang memengaruhinya dibahas dalam artikel ini, serta cara mendapatkannya..."

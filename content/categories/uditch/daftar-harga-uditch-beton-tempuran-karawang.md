@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Uditch beton di Tempuran Karawang"
 date: "2025-06-09"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Tempuran Karawang - Penawaran harga Uditch beton dan faktor-faktor yang memengaruhinya dibahas dalam artikel ini, serta cara mendapatkannya..."

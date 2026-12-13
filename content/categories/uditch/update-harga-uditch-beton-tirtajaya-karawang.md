@@ -1,6 +1,7 @@
 ---
 title: "Update Harga Uditch beton di Tirtajaya Karawang"
 date: "2025-07-05"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Tirtajaya Karawang - Artikel ini membahas perihal harga Uditch beton, faktor-faktor yang memengaruhinya, dan bagaimana Anda bisa memperoleh penawaran..."

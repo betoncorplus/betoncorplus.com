@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Uditch beton di Cakung Jakarta"
 date: "2025-08-27"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Cakung Jakarta - Artikel ini membahas perihal harga Uditch beton, faktor-faktor yang memengaruhinya, dan bagaimana Anda bisa memperoleh penawaran..."

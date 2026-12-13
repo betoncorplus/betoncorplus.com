@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Uditch beton di Mangga Dua Jakarta"
 date: "2025-09-08"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Mangga Dua Jakarta - Artikel ini membahas perihal harga Uditch beton, faktor-faktor yang memengaruhinya, dan bagaimana Anda bisa memperoleh penawaran..."

@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Uditch beton di Parung Bogor"
 date: "2025-04-24"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Parung Bogor - Artikel ini membahas perihal harga Uditch beton, faktor-faktor yang memengaruhinya, dan bagaimana Anda bisa mendapatkan penawaran..."

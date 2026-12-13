@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Pagar Panel Beton di Senen Jakarta"
 date: "2024-11-14"
+lastmod: "2026-12-13"
 categories: ["pagar"]
 type: "product"
 description: "Pagar Panel Beton di Senen Jakarta, artikel ini membahas tentang Pagar Panel Beton, faktor-faktor yang mempengaruhi harganya, dan bagaimana Anda bisa mendapatkan..."

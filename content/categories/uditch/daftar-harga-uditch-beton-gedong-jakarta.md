@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Uditch beton di Gedong Jakarta"
 date: "2025-05-01"
+lastmod: "2026-12-13"
 categories: ["uditch"]
 type: "product"
 description: "HUditch beton di Gedong Jakarta - Artikel ini membahas tentang harga Uditch beton, faktor-faktor yang memengaruhinya, dan bagaimana Anda bisa memperoleh penawaran..."

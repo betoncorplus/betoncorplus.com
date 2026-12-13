@@ -1,6 +1,7 @@
 ---
 title: "Info Harga Pagar Panel Beton di Karet Tengsin Jakarta"
 date: "2025-07-07"
+lastmod: "2026-12-13"
 categories: ["pagar"]
 type: "product"
 description: "Pagar Panel Beton di Karet Tengsin Jakarta, artikel ini membahas tentang Pagar Panel Beton, faktor-faktor yang mempengaruhi harganya, dan bagaimana Anda bisa memperoleh..."

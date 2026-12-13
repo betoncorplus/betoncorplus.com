@@ -1,6 +1,7 @@
 ---
 title: "Daftar Harga Pagar Panel Beton di Pondok Bambu Jakarta"
 date: "2025-01-22"
+lastmod: "2026-12-13"
 categories: ["pagar"]
 type: "product"
 description: "Pagar Panel Beton di Pondok Bambu Jakarta, artikel ini membahas tentang Pagar Panel Beton, faktor-faktor yang mempengaruhi harganya, dan bagaimana Anda bisa memperoleh..."

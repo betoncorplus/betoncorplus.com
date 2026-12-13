@@ -1,6 +1,7 @@
 ---
 title: "Update Harga Pagar Beton Precast di Tangki Jakarta"
 date: "2024-10-02"
+lastmod: "2026-12-13"
 categories: ["pagar"]
 type: "product"
 description: "artikel ini akan membahas mengenai Pagar Beton Precast, faktor-faktor yang mempengaruhinya, serta cara Anda untuk memperoleh..."
