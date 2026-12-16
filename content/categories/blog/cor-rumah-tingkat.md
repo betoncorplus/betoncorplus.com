@@ -1,7 +1,7 @@
 ---
 title: "Cor Rumah Tingkat: Panduan Lengkap Kekuatan, Biaya, dan Proses Pengecoran"
 date: "2026-10-19"
-lastmod: "2026-10-19"
+lastmod: "2026-12-16"
 categories: "[blog]"
 focus_keyphrase: "cor rumah tingkat"
 meta_title: "Cor Rumah Tingkat: Panduan Lengkap Kekuatan, Biaya, dan Proses Pengecoran - BetonCorPlus"
@@ -12,7 +12,7 @@ tags: ["cor rumah tingkat", "beton readymix", "pengecoran rumah", "mutu beton", 
 toc: true
 draft: false
 ---
-**Cor Rumah Tingkat: Panduan Lengkap Kekuatan, Biaya, dan Proses Pengecoran** – Membangun rumah bertingkat membutuhkan fondasi yang kokoh dan struktur yang andal. Pengecoran yang tepat adalah kunci utama dalam mewujudkan hal tersebut. Di (not detected), kami, BetonCorPlus, hadir untuk memberikan solusi beton readymix berkualitas tinggi dan layanan pengecoran profesional untuk membangun hunian impian Anda. Artikel ini akan memandu Anda melalui aspek-aspek penting pengecoran rumah tingkat, termasuk pemilihan mutu beton, perkiraan biaya, langkah-langkah pelaksanaan, hingga alasan memilih penyedia terpercaya.
+**Cor Rumah Tingkat: Panduan Lengkap Kekuatan, Biaya, dan Proses Pengecoran** – Membangun rumah bertingkat membutuhkan fondasi yang kokoh dan struktur yang andal. Pengecoran yang tepat adalah kunci utama dalam mewujudkan hal tersebut. Di (not detected), kami, BetonCorPlus, hadir untuk memberikan solusi beton readymix berkualitas tinggi dan layanan pengecoran profesional untuk membangun hunian impian Anda. Artikel ini akan memandu Anda melalui aspek-aspek penting pengecoran rumah tingkat, termasuk pemilihan mutu beton, perkiraan biaya, langkah-langkah pelaksanaan, hingga alasan memilih penyedia terpercaya, serta panduan lengkap untuk [cor rumah lantai 2](/categories/blog/cor-rumah-lantai-2/).
 
 ## Mutu Beton yang Tepat untuk Cor Rumah Tingkat: Fondasi Kekuatan Bangunan
 

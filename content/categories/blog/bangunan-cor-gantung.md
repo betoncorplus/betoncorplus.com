@@ -1,7 +1,7 @@
 ---
 title: "Bangunan Cor Gantung: Panduan Lengkap Aplikasi, Kelebihan, dan Estimasi Biaya 2026"
 date: "2026-10-26"
-lastmod: "2026-10-27"
+lastmod: "2026-12-16"
 categories: "[blog]"
 focus_keyphrase: "bangunan cor gantung"
 meta_title: "Bangunan Cor Gantung: Panduan Lengkap Aplikasi, Kelebihan, dan Estimasi Biaya 2026 - BetonCorPlus"
@@ -45,6 +45,6 @@ Keberhasilan proyek bangunan cor gantung bergantung pada perencanaan yang kompre
 - **Prosedur Pengecoran:** Pengecoran harus dilakukan secara berkelanjutan tanpa interupsi untuk menghindari risiko retak akibat penyusutan. Manfaatkan *concrete pump* untuk efisiensi pengecoran, terutama di area yang sulit dijangkau.
 - **Kontrol Kualitas:** Implementasikan sistem pengawasan kualitas yang ketat selama seluruh tahapan konstruksi untuk memastikan kesesuaian dengan spesifikasi desain dan standar kualitas yang ditetapkan.
 
-BetonCorPlus memiliki pengalaman luas dalam menyediakan layanan pengecoran untuk proyek bangunan cor gantung di (not detected). Kami menjamin kualitas beton readymix yang Kami sediakan dan menawarkan solusi pengecoran yang efisien dan terpercaya. [Simak artikel Kami mengenai cor lantai dak](/categories/blog/bangunan-cor-dak/) untuk informasi lebih lanjut tentang layanan Kami.
+BetonCorPlus memiliki pengalaman luas dalam menyediakan layanan pengecoran untuk proyek bangunan cor gantung di (not detected). [Simak panduan lengkap cor lantai 2](/categories/blog/cor-lantai-2-pakai-hebel/) untuk solusi konstruksi yang lebih ringan dan efisien. Kami menjamin kualitas beton readymix yang Kami sediakan dan menawarkan solusi pengecoran yang efisien dan terpercaya. [Simak artikel Kami mengenai cor lantai dak](/categories/blog/bangunan-cor-dak/) untuk informasi lebih lanjut tentang layanan Kami.
 
 Jika Anda memiliki pertanyaan tambahan atau membutuhkan konsultasi lebih lanjut, jangan ragu untuk menghubungi Kami melalui tombol **WhatsApp** atau **Telepon** yang tersedia pada halaman ini.
