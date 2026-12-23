@@ -1,7 +1,7 @@
 ---
 title: "Cor Rumah Lantai 2: Panduan Lengkap Kekuatan, Biaya, dan Proses Pengecoran"
 date: "2026-10-18"
-lastmod: "2026-12-16"
+lastmod: "2026-12-23"
 categories: "[blog]"
 focus_keyphrase: "cor rumah lantai 2"
 meta_title: "Cor Rumah Lantai 2: Panduan Lengkap Kekuatan, Biaya, dan Proses Pengecoran - BetonCorPlus"
@@ -51,4 +51,4 @@ Jika proyek Anda memiliki keterbatasan akses, mini concrete pump bisa menjadi so
   </tbody>
 </table>
 
-Butuh informasi lebih lanjut atau penawaran harga? Gunakan tombol **Telepon** atau **WhatsApp** di situs Kami untuk berkonsultasi dengan tim ahli Kami. [Supplier Cor Beton Readymix Untuk Rumah di Abadijaya Depok](/categories/rumah/supplier-cor-beton-readymix-untuk-rumah-di-abadijaya-depok/) menawarkan solusi serupa untuk area lain. Jangan tunda, percayakan cor rumah lantai 2 Anda kepada BetonCorPlus untuk hasil yang kuat, tahan lama, dan sesuai harapan Anda di (not detected)! [Pelajari juga panduan lengkap untuk cor rumah panggung](/categories/blog/cor-rumah-panggung/) untuk opsi konstruksi lainnya.
+Butuh informasi lebih lanjut atau penawaran harga? Gunakan tombol **Telepon** atau **WhatsApp** di situs Kami untuk berkonsultasi dengan tim ahli Kami. [Supplier Cor Beton Readymix Untuk Rumah di Abadijaya Depok](/categories/rumah/supplier-cor-beton-readymix-untuk-rumah-di-abadijaya-depok/) menawarkan solusi serupa untuk area lain. Jangan tunda, percayakan cor rumah lantai 2 Anda kepada BetonCorPlus untuk hasil yang kuat, tahan lama, dan sesuai harapan Anda di (not detected)! [Pelajari lebih lanjut tentang cor rumah tingkat](/categories/blog/cor-rumah-tingkat/) untuk opsi konstruksi yang lebih kompleks. [Pelajari juga panduan lengkap untuk cor rumah panggung](/categories/blog/cor-rumah-panggung/) untuk opsi konstruksi lainnya.
