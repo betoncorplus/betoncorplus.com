@@ -645,7 +645,20 @@
     "/categories/pagar/info-harga-pagar-panel-beton-duri-jakarta/",
     "/categories/pagar/info-harga-pagar-panel-beton-gedong-jakarta/",
     "/categories/pagar/info-harga-pagar-panel-beton-gondangdia-jakarta/",
-    "/categories/pagar/info-harga-pagar-panel-beton-halim-jakarta/"
+    "/categories/pagar/info-harga-pagar-panel-beton-halim-jakarta/",
+    "/categories/pagar/info-harga-pagar-panel-beton-cipayung-depok/",
+    "/categories/pagar/info-harga-pagar-panel-beton-johar-baru-jakarta/",
+    "/categories/pagar/info-harga-pagar-panel-beton-jonggol-bogor/",
+    "/categories/pagar/info-harga-pagar-panel-beton-kalibaru-jakarta/",
+    "/categories/pagar/info-harga-pagar-panel-beton-kamal-jakarta/",
+    "/categories/pagar/info-harga-pagar-panel-beton-kapuk-muara-jakarta/",
+    "/categories/pagar/info-harga-pagar-panel-beton-karet-jakarta/",
+    "/categories/pagar/info-harga-pagar-panel-beton-karet-tengsin-jakarta/",
+    "/categories/pagar/info-harga-pagar-panel-beton-kebagusan-jakarta/",
+    "/categories/pagar/info-harga-pagar-panel-beton-kemanggisan-jakarta/",
+    "/categories/pagar/info-harga-pagar-panel-beton-kembangan-jakarta/",
+    "/categories/pagar/info-harga-pagar-panel-beton-kotabaru-karawang/",
+    "/categories/pagar/info-harga-pagar-panel-beton-krendang-jakarta/"
   ],
   "failed": {
     "/categories/jalan/jual-cor-beton-readymix-untuk-jalan-di-babakan-asem-tangerang/": 2,
@@ -1079,8 +1092,13 @@
     "/categories/pagar/info-harga-pagar-panel-beton-bintaro-jakarta/": 1,
     "/categories/pagar/info-harga-pagar-panel-beton-bogor-timur-kota-bogor/": 1,
     "/categories/pagar/info-harga-pagar-panel-beton-cibungbulang-bogor/": 2,
-    "/categories/pagar/info-harga-pagar-panel-beton-cilaku-kabupaten-cianjur/": 1,
+    "/categories/pagar/info-harga-pagar-panel-beton-cilaku-kabupaten-cianjur/": 2,
     "/categories/pagar/info-harga-pagar-panel-beton-cipayung-depok/": 1,
-    "/categories/pagar/info-harga-pagar-panel-beton-gekbrong-kabupaten-cianjur/": 1
+    "/categories/pagar/info-harga-pagar-panel-beton-gekbrong-kabupaten-cianjur/": 2,
+    "/categories/pagar/info-harga-pagar-panel-beton-karangtengah-kabupaten-cianjur/": 1,
+    "/categories/pagar/info-harga-pagar-panel-beton-kebon-melati-jakarta/": 1,
+    "/categories/pagar/info-harga-pagar-panel-beton-kedaung-kaliangke-jakarta/": 1,
+    "/categories/pagar/info-harga-pagar-panel-beton-kota-bambu-jakarta/": 1,
+    "/categories/pagar/info-harga-pagar-panel-beton-krukut-depok/": 1
   }
 }
