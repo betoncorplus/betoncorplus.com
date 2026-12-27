@@ -922,5 +922,19 @@
     "matchedTitle": "Bangunan Cor Dak: Panduan Lengkap Material, Pelaksanaan, dan Estimasi Biaya 2026",
     "taggedAt": "2026-12-21T14:16:37.247Z",
     "algoVersion": 2
+  },
+  "rumah cor dak minimalis": {
+    "reason": "similar to existing article",
+    "matchedFile": "bangunan-cor-dak.md",
+    "matchedTitle": "Bangunan Cor Dak: Panduan Lengkap Material, Pelaksanaan, dan Estimasi Biaya 2026",
+    "taggedAt": "2026-12-27T12:42:00.461Z",
+    "algoVersion": 2
+  },
+  "rumah cor beton": {
+    "reason": "similar to existing article",
+    "matchedFile": "beton-bangunan-rumah.md",
+    "matchedTitle": "Beton Bangunan Rumah: Panduan Memilih Mutu dan Layanan Terbaik di Jabodetabek",
+    "taggedAt": "2026-12-27T12:42:00.461Z",
+    "algoVersion": 2
   }
 }
