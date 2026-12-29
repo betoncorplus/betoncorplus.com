@@ -722,7 +722,17 @@
     "/categories/pagar/update-harga-pagar-beton-precast-jayakerta-karawang/",
     "/categories/pagar/update-harga-pagar-beton-precast-jembatan-lima-jakarta/",
     "/categories/pagar/update-harga-pagar-beton-precast-joglo-jakarta/",
-    "/categories/pagar/update-harga-pagar-beton-precast-kampung-rawa-jakarta/"
+    "/categories/pagar/update-harga-pagar-beton-precast-kampung-rawa-jakarta/",
+    "/categories/pagar/update-harga-pagar-beton-precast-cipanas-kabupaten-cianjur/",
+    "/categories/pagar/update-harga-pagar-beton-precast-gunungsindur-bogor/",
+    "/categories/pagar/update-harga-pagar-beton-precast-jembatan-besi-jakarta/",
+    "/categories/pagar/update-harga-pagar-beton-precast-kapuk-muara-jakarta/",
+    "/categories/pagar/update-harga-pagar-beton-precast-kartini-jakarta/",
+    "/categories/pagar/update-harga-pagar-beton-precast-kebon-bawang-jakarta/",
+    "/categories/pagar/update-harga-pagar-beton-precast-kebonsirih-jakarta/",
+    "/categories/pagar/update-harga-pagar-beton-precast-kedaung-depok/",
+    "/categories/pagar/update-harga-pagar-beton-precast-kedaung-kaliangke-jakarta/",
+    "/categories/pagar/update-harga-pagar-beton-precast-kelapa-gading-jakarta/"
   ],
   "failed": {
     "/categories/jalan/jual-cor-beton-readymix-untuk-jalan-di-babakan-asem-tangerang/": 2,
@@ -1174,10 +1184,17 @@
     "/categories/pagar/update-harga-pagar-beton-precast-baru-jakarta/": 1,
     "/categories/pagar/update-harga-pagar-beton-precast-cikalongkulon-kabupaten-cianjur/": 1,
     "/categories/pagar/update-harga-pagar-beton-precast-cipanas-kabupaten-cianjur/": 1,
-    "/categories/pagar/update-harga-pagar-beton-precast-cipinang-cempedak-jakarta/": 1,
-    "/categories/pagar/update-harga-pagar-beton-precast-cugenang-kabupaten-cianjur/": 1,
+    "/categories/pagar/update-harga-pagar-beton-precast-cipinang-cempedak-jakarta/": 2,
+    "/categories/pagar/update-harga-pagar-beton-precast-cugenang-kabupaten-cianjur/": 2,
     "/categories/pagar/update-harga-pagar-beton-precast-gunungsindur-bogor/": 1,
     "/categories/pagar/update-harga-pagar-beton-precast-jembatan-besi-jakarta/": 1,
-    "/categories/pagar/update-harga-pagar-beton-precast-kamal-muara-jakarta/": 1
+    "/categories/pagar/update-harga-pagar-beton-precast-kamal-muara-jakarta/": 2,
+    "/categories/pagar/update-harga-pagar-beton-precast-kampung-tengah-jakarta/": 1,
+    "/categories/pagar/update-harga-pagar-beton-precast-karawang-barat-karawang/": 1,
+    "/categories/pagar/update-harga-pagar-beton-precast-kebagusan-jakarta/": 1,
+    "/categories/pagar/update-harga-pagar-beton-precast-kebon-kosong-jakarta/": 1,
+    "/categories/pagar/update-harga-pagar-beton-precast-kebon-melati-jakarta/": 1,
+    "/categories/pagar/update-harga-pagar-beton-precast-kebonpala-jakarta/": 1,
+    "/categories/pagar/update-harga-pagar-beton-precast-kemayoran-jakarta/": 1
   }
 }
