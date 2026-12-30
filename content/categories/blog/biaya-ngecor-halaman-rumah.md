@@ -1,7 +1,7 @@
 ---
 title: "Biaya Ngecor Halaman Rumah: Panduan Lengkap & Estimasi Terbaru di Jabodetabek"
 date: "2026-11-04"
-lastmod: "2026-11-05"
+lastmod: "2026-12-30"
 categories: "[blog]"
 focus_keyphrase: "biaya ngecor halaman rumah"
 meta_title: "Biaya Ngecor Halaman Rumah: Panduan Lengkap & Estimasi Terbaru di Jabodetabek - BetonCorPlus"
@@ -28,7 +28,7 @@ Agar Anda memiliki gambaran yang lebih konkret, berikut adalah estimasi biaya ng
 
 Misalnya, Anda berencana mengecor area seluas 50 meter persegi dengan beton mutu K-225 dan ketebalan 10 cm. Volume beton yang diperlukan dihitung dengan rumus: Luas x Ketebalan, yaitu 50 m² x 0,1 m = 5 m³. Harga beton readymix K-225 di Jabodetabek saat ini berkisar antara Rp 850.000 hingga Rp 950.000 per meter kubik. Dengan demikian, biaya material beton adalah 5 m³ x Rp 900.000 = Rp 4.500.000.
 
-Sementara itu, biaya tenaga kerja pengecoran umumnya berkisar antara Rp 150.000 hingga Rp 250.000 per meter persegi. Untuk halaman 50 m², biaya tenaga kerja menjadi Rp 7.500.000 – Rp 12.500.000. Jika Anda memerlukan sewa concrete pump, biaya bervariasi tergantung ukuran dan durasi sewa, tetapi umumnya berkisar Rp 1.000.000 - Rp 3.000.000 per hari. Dengan demikian, total biaya ngecor halaman seluas 50 meter persegi dapat berkisar antara Rp 13.000.000 hingga Rp 19.000.000. Angka-angka ini hanyalah perkiraan awal. Untuk mendapatkan penawaran yang lebih presisi dan sesuai dengan detail proyek Anda, hubungi Kami — tim ahli BetonCorPlus siap membantu Anda.
+Sementara itu, biaya tenaga kerja pengecoran umumnya berkisar antara Rp 150.000 hingga Rp 250.000 per meter persegi. Untuk halaman 50 m², biaya tenaga kerja menjadi Rp 7.500.000 – Rp 12.500.000. Jika Anda memerlukan sewa concrete pump, biaya bervariasi tergantung ukuran dan durasi sewa, tetapi umumnya berkisar Rp 1.000.000 - Rp 3.000.000 per hari. Dengan demikian, total biaya ngecor halaman seluas 50 meter persegi dapat berkisar antara Rp 13.000.000 hingga Rp 19.000.000. Angka-angka ini hanyalah perkiraan awal, dan untuk [perhitungan biaya ngecor rumah yang lebih detail](/categories/blog/perhitungan-biaya-ngecor-rumah/) Anda dapat membaca panduan lengkap kami. Untuk mendapatkan penawaran yang lebih presisi dan sesuai dengan detail proyek Anda, hubungi Kami — tim ahli BetonCorPlus siap membantu Anda.
 
 ![Pengecoran halaman rumah dengan concrete pump](/images/artikel/biaya-ngecor-halaman-rumah.jpg)
 
@@ -54,6 +54,6 @@ Beton K-225 seringkali sudah memadai untuk halaman rumah yang tidak akan menahan
 
 Ada beberapa langkah praktis yang dapat Anda ambil untuk mengoptimalkan anggaran pengecoran halaman rumah. Pertama, lakukan perbandingan harga dari beberapa penyedia beton readymix dan layanan pengecoran untuk mendapatkan penawaran terbaik. Kedua, pertimbangkan penggunaan beton K-225 jika halaman Anda tidak membutuhkan kekuatan ekstra. Ketiga, pastikan dasar halaman telah dipadatkan secara memadai sebelum pengecoran untuk mengurangi volume beton yang dibutuhkan.
 
-Keempat, pantau penawaran dan diskon yang mungkin tersedia dari penyedia beton readymix. Kelima, dan ini sangat krusial, hindari melakukan pengecoran selama musim hujan. Air hujan dapat mengganggu proses pengeringan dan berpotensi melemahkan struktur beton. BetonCorPlus siap memberikan solusi pengecoran yang hemat biaya dan berkualitas tinggi untuk properti Anda di Jabodetabek.
+Keempat, pantau penawaran dan diskon yang mungkin tersedia dari penyedia beton readymix. Kelima, dan ini sangat krusial, hindari melakukan pengecoran selama musim hujan [terutama karena dampaknya terhadap kualitas beton](/categories/blog/ngecor-rumah-saat-hujan/). Air hujan dapat mengganggu proses pengeringan dan berpotensi melemahkan struktur beton. BetonCorPlus siap memberikan solusi pengecoran yang hemat biaya dan berkualitas tinggi untuk properti Anda di Jabodetabek.
 
 Butuh informasi lebih lanjut atau ingin mendapatkan penawaran harga khusus? Jangan ragu untuk menggunakan tombol **Telepon** atau **WhatsApp** yang tersedia di halaman ini. Tim Kami akan dengan senang hati menjawab pertanyaan Anda dan membantu mewujudkan proyek halaman rumah impian Anda.
